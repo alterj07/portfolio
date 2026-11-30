@@ -3,7 +3,7 @@ import React from 'react';
 import Link from 'next/link'
 import '../css/projectsFeature.css';
 import FinertiaCard from  '../components/projectCards/FinertiaCard'
-import AlgoArcadeCard from  '../components/projectCards/AlgoArcadeCard'
+import AfarCard from  '../components/projectCards/AfarCard'
 import ScrollReveal from './ScrollReveal';
 
 export default function FeatureProjects() {
@@ -23,7 +23,7 @@ export default function FeatureProjects() {
                 <div id = "projectsFeatureWrapper">
                     <div id = "projectsFeatureContainer">
                         <FinertiaCard/>
-                        <AlgoArcadeCard/>
+                        <AfarCard/>
                     </div>
                 </div>
             </ScrollReveal>
