@@ -270,7 +270,8 @@ function TAMUTimeline() {
                 <h3 className = "timeline-name">Texas A&M University</h3>
                 <h4 className = "timeline-title">Student</h4>
                 <ul className = "timeline-description">
-                    <li>Pursuing a degree in Computer Science with Engineering Honors</li>
+                    <li>Pursuing a degree in Computer Engineering with Engineering Honors</li>
+                    <li>Minoring in Statistics</li>
                 </ul>
             </TimelineContent>
         </TimelineItem>
