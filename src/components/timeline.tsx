@@ -84,6 +84,7 @@ export default function TimelineComponent(){
                     {mode === 'experience' && (
                         <div id = "timelineExperience">
                             <Timeline id = "timeline" sx={{[`& .${timelineOppositeContentClasses.root}`]: {flex: 0,},}}>
+                                <ResearchTimeline/>
                                 <PozzleTimeline />
                                 <DateMaroonTimeline />
                                 <SilviaTimeline />
@@ -103,9 +104,34 @@ export default function TimelineComponent(){
     );
 }
 
-function PozzleTimeline() {
+function ResearchTimeline() {
     return (
         <TimelineItem className = "timeline-item">
+            <TimelineOppositeContent/>
+            <TimelineSeparator>
+                <TimelineDot sx={{ border: 'none', padding: 0 }}>
+                    <TAMULogo/>
+                </TimelineDot>
+            </TimelineSeparator>
+            <TimelineContent className = "timeline-content">
+                <h4 className = "timeline-date">November 2026 - Current</h4>
+                <h3 className = "timeline-name">Texas A&M University</h3>
+                <h4 className = "timeline-title">Undergraduate Researcher</h4>
+                <div className = "timeline-description-container">
+                    <ul className = "timeline-description">
+                        <li>Researching decompilation of compiled YARA malware-detection rules with a small language model.</li>
+                        <li>Reverse-engineering YARA&apos;s compiled format: its 12-section file layout and stack-machine bytecode.</li>
+                        <li>Writing and testing YARA detection rules, and decompiling stripped binaries in Ghidra.</li>
+                    </ul>
+                </div>
+            </TimelineContent>
+        </TimelineItem>
+    )
+}
+
+function PozzleTimeline() {
+    return (
+        <TimelineItem className = "timeline-item">Integrated messaging with the notifications service to alert users of new messages, and restricted image sharing to non-explicit content.
             <TimelineOppositeContent/>
             <TimelineSeparator>
                 <TimelineDot sx={{ border: 'none', padding: 0 }}>
