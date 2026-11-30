@@ -112,6 +112,7 @@ function ResearchTimeline() {
                 <TimelineDot sx={{ border: 'none', padding: 0 }}>
                     <TAMULogo/>
                 </TimelineDot>
+                <TimelineConnector />
             </TimelineSeparator>
             <TimelineContent className = "timeline-content">
                 <h4 className = "timeline-date">November 2026 - Current</h4>
