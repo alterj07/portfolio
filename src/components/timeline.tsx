@@ -131,7 +131,7 @@ function ResearchTimeline() {
 
 function PozzleTimeline() {
     return (
-        <TimelineItem className = "timeline-item">Integrated messaging with the notifications service to alert users of new messages, and restricted image sharing to non-explicit content.
+        <TimelineItem className = "timeline-item">
             <TimelineOppositeContent/>
             <TimelineSeparator>
                 <TimelineDot sx={{ border: 'none', padding: 0 }}>
